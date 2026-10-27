@@ -1,0 +1,1233 @@
+ STRAND7_0000.out
+************************************************************************
+**                                                                    **
+**                                                                    **
+**                        OpenCourant Starter                         **
+**                                                                    **
+**            Non-linear Finite Element Analysis Software             **
+**                                                                    **
+**                                                                    **
+**                                                                    **
+**                  Windows 64 bits, Intel compiler                   **
+**                      Double Precision Version                      **
+**                                                                    **
+**                                                                    **
+**                                                                    **
+************************************************************************
+** OpenCourant Software                                               **
+** COPYRIGHT (C) 2026 Siemens                                         **
+** Licensed under GNU Affero General Public License.                  **
+** See License file.                                                  **
+************************************************************************
+ 
+  
+ COMPUTATION HARDWARE DESCRIPTION
+  
+ HOSTNAME     CPU TYPE, FREQUENCY AND MEMORY
+ <hostname>   <cpu>
+  
+ STACKSIZE  . . . . . . . . . . . . . . . . . . . . 1430 MB
+ THREAD STACKSIZE . . . . . . . . . . . . . . . . . 400 MB
+ 
+************************************************************************
+* INPUT DECK
+************************************************************************
+
+  MAIN DECK  : 
+
+      STRAND7_0000.rad
+
+
+
+************************************************************************
+* INPUT READING PROCESS
+************************************************************************
+
+ -NO SYNTAX ERROR DETECTED DURING INPUT READING PROCESS
+
+
+
+
+
+
+    UNIT SYSTEMS DEFINITION     
+    -----------------------     
+
+                                                          MASS                LENGTH              TIME
+    WORK UNIT SYSTEM . . . . . . ( Mg , mm , s   ) 1.0000000000000E+03 1.0000000000000E-03 1.0000000000000E+00
+    INPUT UNIT SYSTEM  . . . . . ( Mg , mm , s   ) 1.0000000000000E+03 1.0000000000000E-03 1.0000000000000E+00
+1x7 strand (6 helical wires on a straight core) in tension, /INTER/TYPE11
+
+
+    CONTROL  PARAMETERS                                                                  
+    -------------------                                                                  
+
+    IPRI  : PRINTOUT FLAG . . . . . . . . . . . . . . . .         0
+    INVERS: MANUAL VERSION OF THIS INPUT DECK . . . . . .      2025
+    NSUBS:   NUMBER OF SUBSETS. . . . . . . . . . . . . .         1
+    NPART:   NUMBER OF PARTS. . . . . . . . . . . . . . .         7
+    NUMMAT: NUMBER OF MATERIALS . . . . . . . . . . . . .         1
+    NUMGEO: NUMBER OF PROPERTY SETS . . . . . . . . . . .         2
+    NUMNOD: NUMBER OF NODAL POINTS. . . . . . . . . . . .       178
+    NUMSKW: NUMBER OF SKEW REFERENCE FRAMES . . . . . . .         0
+    NUMBCS: NUMBER OF BOUNDARY CONDITIONS . . . . . . . .         2
+    NUMFRAM: NUMBER OF REFERENCE FRAMES . . . . . . . . .         0
+    NUMELQ: NUMBER OF 2D QUAD ELEMENTS. . . . . . . . . .         0
+    NUMELT3 : NUMBER OF 2D TRIA ELEMENTS. . . . . . . . .         0
+    NUMELS: NUMBER OF 3D SOLID ELEMENTS . . . . . . . . .         0
+    NUMELC: NUMBER OF 3D SHELL ELEMENTS (4-NODES) . . . .         0
+    NUMELT: NUMBER OF 3D TRUSS ELEMENTS . . . . . . . . .         0
+    NUMELP: NUMBER OF 3D BEAM  ELEMENTS . . . . . . . . .       168
+    NUMELR: NUMBER OF 3D SPRING ELEMENTS. . . . . . . . .         0
+    NUMELTG: NUMBER OF 3D SHELL ELEMENTS (3-NODES). . . .         0
+    NUMELX: NUMBER OF MULTIPURPOSE ELEMENTS . . . . . . .         0
+    NUMELIG3D: NUMBER OF ISO-GEOMETRIC ELEMENTS . . . . .         0
+    NUMSPH : NUMBER OF SMOOTH PARTICLES (SPH CELLS) . . .         0
+    NSPHBCS: NUMBER OF SPH SYMMETRY CONDITIONS. . . . . .         0
+    NSPHIO : NUMBER OF SPH INLET/OUTLET CONDITIONS. . . .         0
+
+    NFUNCT: NUMBER OF USER'S FUNCTIONS . . . . . . . . .          1
+    NGRAV:  NUMBER OF GRAVITY LOADS . . . . . . . . . . .         0
+    NFUNC2D:  NUMBER OF USER 2D FUNCTIONS . . . . . . . .         0
+    NINIGRV:NUMBER OF INITIAL GRAVITY LOADS . . . . . . .         0
+    NCONLD: NUMBER OF CONCENTRATED LOADS. . . . . . . . .         0
+    NINVEL: NUMBER OF INITIAL VELOCITIES. . . . . . . . .         0
+    NPRELD: NUMBER OF PRESSURE LOADS. . . . . . . . . . .         0
+    NINIMAP1D: NUMBER OF INITIAL 1D MAPPING.. . . . . . .         0
+    NINIMAP2D: NUMBER OF INITIAL 2D MAPPING.. . . . . . .         0
+    NUMBER OF ACCELEROMETERS. . . . . . . . . . . . . . .         0
+    NUMBER OF SENSORS . . . . . . . . . . . . . . . . . .         0
+    NUMBER OF GAUGES. . . . . . . . . . . . . . . . . . .         0
+    NINTER: NUMBER OF INTERFACES. . . . . . . . . . . . .         1
+    NRWALL: NUMBER OF RIGID WALLS . . . . . . . . . . . .         0
+    NRBODY: NUMBER OF RIGID BODIES. . . . . . . . . . . .         2
+    NFXBODY: NUMBER OF FLEXIBLE BODIES. . . . . . . . . .         0
+    NCONX : NUMBER OF RIGID LINKS TO MADYMO BODIES. . . .         0
+    NODMAS: NUMBER OF ADDED NODAL MASSES. . . . . . . . .         0
+    NIMPDISP: NUMBER OF IMPOSED DISPLACEMENTS . . . . . .         1
+    NIMPVEL: NUMBER OF IMPOSED VELOCITIES . . . . . . . .         0
+    NIMPACC: NUMBER OF IMPOSED ACCELERATIONS . . . . . .          0
+    NRIVET: NUMBER OF RIVETS OR SPOT WELDS. . . . . . . .         0
+    NSECT : NUMBER OF SECTIONS SAVED (TIME HISTORY PLOTS)         0
+    NJOINT: NUMBER OF JOINTS. . . . . . . . . . . . . . .         0
+    NACTIV: NUMBER OF ELEMENT DEACTIVATION GROUPS . . . .         0
+    NDAMP:  NUMBER OF RAYLEIGH DAMPING GROUPS . . . . . .         1
+    NGJOINT: NUMBER OF GEAR TYPE JOINTS . . . . . . . . .         0
+    NUMMPC: NUMBER OF MULTI-POINT CONSTRAINTS . . . . . .         0
+    NR2RLNK: NUMBER OF EXTERNAL COUPLING LINKS . . . . .          0
+    NSUBDOM: NUMBER OF SUBDOMAINS . . . . . .. . . . . .          0
+    NVOLU:  NUMBER OF MONITORED VOLUMES . . . . . . . . .         0
+    NEIG:   NUMBER OF EIGEN AND STATIC MODES PROBLEMS . .         0
+    NBEM:   NUMBER OF BEM SOLVED PROBLEMS . . . . . . . .         0
+    NRBE2:  NUMBER OF RBE2 RIGID ELEMENTS . . . . . . . .         0
+    NRBE3:  NUMBER OF RBE3 CONSTRAINT ELEMENTS  . . . . .         0
+    INITIAL STRESS FILE =
+                                          FLAG ISIGI. . .         0
+
+
+    N2D3D : ANALYSIS TYPE: 0=3D,1=AXISYM,2=PLANE STRAIN .         0
+
+
+    ANALYSIS OPTIONS
+    ----------------
+
+    INTEG8 : 8 GAUSS POINT CONDENSED INTEGRATION . . . . .         0
+    IPARITH: PARALLEL ARITHMETIC FLAG (2 OFF, 1 0N). . . .         1
+    IUSERW : GENERAL USER WINDOW FLAG. . . . . . . . . . .         0
+    ISOLID : DEFAULT BRICK FORMULATION FLAG. . . . . . . .         1
+    ITET4  : DEFAULT TETRA4 FORMULATION FLAG . . . . . . .         0
+    ITET10 : DEFAULT TETRA10 FORMULATION FLAG. . . . . . .      1000
+    ISMSTR : DEFAULT BRICK SMALL STRAIN FLAG . . . . . . .         0
+    ICPRE  : DEFAULT SOLID CONSTANT PRESSURE FLAG. . . . .         0
+    ISHELL : DEFAULT SHELL FORMULATION FLAG. . . . . . . .         1
+    ISST   : DEFAULT SHELL SMALL STRAIN FLAG . . . . . . .         0
+    ITHK   : DEFAULT SHELL THICKNESS VARIATION FLAG. . . .         0
+    IPLA   : DEFAULT PLANE STRESS PLASTICITY FLAG. . . . .         0
+    ISTR   : DEFAULT SHELL STRAIN COMPUTATION FLAG . . . .         1
+    ISHEA  : DEFAULT SHELL SHEAR COMPUTATION FLAG. . . . .         0
+    INSH   : SHELL INERTIA FLAG. . . . . . . . . . . . . .         0
+    ISH3N  : DEFAULT 3 NODE SHELL FORMULATION FLAG . . . .         2
+    NPTS   : SHELL PROPERTIES DEFAULT NUMBER OF           
+             INTEGRATION POINTS OR LAYERS. . . . . . . . .        -1
+    IFRAME : DEFAULT SOLID FRAME FORMULATION FLAG . . . .          1
+    IOFFSET: DEFAULT SHELL OFFSET FLAG. . . . . . . . . .          0
+    ICONTROL:DEFAULT SOLID DISTORTION CONTROL FLAG. . . .          0
+    ISHFRAM: LOCAL SHELL FRAME DEFINITION. . . . . . . . .         0
+
+
+    LAGRANGE MULTIPLIER OPTIONS
+    ---------------------------
+    LAGM_TOL:CONVERGENCE CRITERION. . . . . . . . . . . . 1.0000000000000E-11
+
+
+    NODAL MASS DISTRIBUTION FLAG . . . . . . . . .         0
+
+
+    SPEED PARAMETERS  
+    ----------------  
+
+    STARTER RUNNING ON. . . . . . . . . . . . . . . . . .         1 THREAD              
+    NUMBER OF SPMD DOMAINS. . . . . . . . . . . . . . . .         1
+    NUMBER OF THREADS PER DOMAIN. . . . . . . . . . . . .         1
+    ARCHITECTURE OPTIMIZATION . . . . . . . . . . . . . .        22, win64               
+    SIZE OF ELEMENT BUFFER. . . . . . . . . . . . . . . .       128
+ 
+     INFO : OMP_NUM_THREADS SET, DEFAULT SETTING IGNORED
+  
+
+
+    LOAD CURVES
+    -----------
+    NUMBER OF LOAD CURVES. . . . . . . . =         1
+
+
+    LOAD CURVE ID . . . . . . . . . . . =         1
+
+    X                     Y               
+     0.000000000000        0.000000000000    
+    1.0000000000000E-04   1.5044921880000E-04
+    2.0000000000000E-04   1.1581250000000E-03
+    3.0000000000000E-04   3.7583789060000E-03
+    4.0000000000000E-04   8.5600000000000E-03
+    5.0000000000000E-04   1.6052246090000E-02
+    6.0000000000000E-04   2.6611875000000E-02
+    7.0000000000000E-04   4.0510175780000E-02
+    8.0000000000000E-04   5.7920000000000E-02
+    9.0000000000000E-04   7.8922792970000E-02
+    1.0000000000000E-03   0.1035156250000    
+    1.1000000000000E-03   0.1316182227000    
+    1.2000000000000E-03   0.1630800000000    
+    1.3000000000000E-03   0.1976870898000    
+    1.4000000000000E-03   0.2351693750000    
+    1.5000000000000E-03   0.2752075195000    
+    1.6000000000000E-03   0.3174400000000    
+    1.7000000000000E-03   0.3614701367000    
+    1.8000000000000E-03   0.4068731250000    
+    1.9000000000000E-03   0.4532030664000    
+    2.0000000000000E-03   0.5000000000000    
+    2.1000000000000E-03   0.5467969336000    
+    2.2000000000000E-03   0.5931268750000    
+    2.3000000000000E-03   0.6385298633000    
+    2.4000000000000E-03   0.6825600000000    
+    2.5000000000000E-03   0.7247924805000    
+    2.6000000000000E-03   0.7648306250000    
+    2.7000000000000E-03   0.8023129102000    
+    2.8000000000000E-03   0.8369200000000    
+    2.9000000000000E-03   0.8683817773000    
+    3.0000000000000E-03   0.8964843750000    
+    3.1000000000000E-03   0.9210772070000    
+    3.2000000000000E-03   0.9420800000000    
+    3.3000000000000E-03   0.9594898242000    
+    3.4000000000000E-03   0.9733881250000    
+    3.5000000000000E-03   0.9839477539000    
+    3.6000000000000E-03   0.9914400000000    
+    3.7000000000000E-03   0.9962416211000    
+    3.8000000000000E-03   0.9988418750000    
+    3.9000000000000E-03   0.9998495508000    
+    4.0000000000000E-03    1.000000000000    
+    0.6000000000000        1.000000000000    
+
+
+    TABLES
+    ------
+    NUMBER OF TABLES . . . . . . . . . . =         0
+
+
+
+    MATERIAL LAWS
+    -------------
+    NUMBER OF MATERIALS. . . . . . . . . =         1
+
+
+     steel
+     MATERIAL NUMBER . . . . . . . . . . . .=         1
+     MATERIAL LAW. . . . . . . . . . . . . .=         1
+
+       ELASTIC MATERIAL (/MAT/LAW01)
+       -----------------------------
+     INITIAL DENSITY . . . . . . . . . . . .= 7.8500000000000E-09
+
+     YOUNG'S MODULUS . . . . . . . . . . . .=  0.1880E+06
+     POISSON'S RATIO . . . . . . . . . . . .=  0.3000E+00
+     SHEAR MODULUS . . . . . . . . . . . . .=  0.7231E+05
+
+
+
+
+         PROPERTY SETS
+         -------------
+
+
+circular d=3.94                         
+     BEAM PROPERTY SET
+     PROPERTY SET NUMBER . . . . . . . . . .=         1
+     BEAM AREA . . . . . . . . . . . . . . .=  12.19220693000    
+     MOMENT OF INERTIA IYY . . . . . . . . .=  11.82918397000    
+     MOMENT OF INERTIA IZZ . . . . . . . . .=  11.82918397000    
+     MOMENT OF INERTIA IXX . . . . . . . . .=  23.65836794000    
+     NODE 1 LOCAL ROTATION RELEASE X DIR.. .=         0
+     NODE 1 LOCAL ROTATION RELEASE Y DIR.. .=         0
+     NODE 1 LOCAL ROTATION RELEASE Z DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE X DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE Y DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE Z DIR.. .=         0
+     SHEAR FORMULATION (0=YES/1=NO). . . . .=         0
+     BEAM STRUCTURAL MEMBRANE DAMPING. . . .=  0.000000000000    
+     BEAM STRUCTURAL FLEXURAL DAMPING. . . .= 1.0000000000000E-02
+
+circular d=3.73                         
+     BEAM PROPERTY SET
+     PROPERTY SET NUMBER . . . . . . . . . .=         2
+     BEAM AREA . . . . . . . . . . . . . . .=  10.92716611000    
+     MOMENT OF INERTIA IYY . . . . . . . . .=  9.501785584000    
+     MOMENT OF INERTIA IZZ . . . . . . . . .=  9.501785584000    
+     MOMENT OF INERTIA IXX . . . . . . . . .=  19.00357117000    
+     NODE 1 LOCAL ROTATION RELEASE X DIR.. .=         0
+     NODE 1 LOCAL ROTATION RELEASE Y DIR.. .=         0
+     NODE 1 LOCAL ROTATION RELEASE Z DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE X DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE Y DIR.. .=         0
+     NODE 2 LOCAL ROTATION RELEASE Z DIR.. .=         0
+     SHEAR FORMULATION (0=YES/1=NO). . . . .=         0
+     BEAM STRUCTURAL MEMBRANE DAMPING. . . .=  0.000000000000    
+     BEAM STRUCTURAL FLEXURAL DAMPING. . . .= 1.0000000000000E-02
+
+
+
+       PARTS
+       -----
+
+
+
+PART:         1,core
+----
+     PROPERTY    :         1 (TYPE 03),circular d=3.94
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.940000000000    
+
+PART:         2,outer_1
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+PART:         3,outer_2
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+PART:         4,outer_3
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+PART:         5,outer_4
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+PART:         6,outer_5
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+PART:         7,outer_6
+----
+     PROPERTY    :         2 (TYPE 03),circular d=3.73
+     MATERIAL    :         1 (LAW  01),steel
+     SUBSET      :         0
+     FRAMEWORK   :         LAGRANGE
+     VIRT. THICKN:         3.730000000000    
+
+ BEAM ELEMENTS
+ -------------
+      LOC-EL     GLO-EL      MATER       GEOM      NODE1      NODE2      NODE3/VECTOR
+         1      10001          1          1      10001      10002     999001
+         2      10002          1          1      10002      10003     999001
+         3      10003          1          1      10003      10004     999001
+         4      10004          1          1      10004      10005     999001
+         5      10005          1          1      10005      10006     999001
+         6      10006          1          1      10006      10007     999001
+         7      10007          1          1      10007      10008     999001
+         8      10008          1          1      10008      10009     999001
+         9      10009          1          1      10009      10010     999001
+        10      10010          1          1      10010      10011     999001
+        11      10011          1          1      10011      10012     999001
+        12      10012          1          1      10012      10013     999001
+        13      10013          1          1      10013      10014     999001
+        14      10014          1          1      10014      10015     999001
+        15      10015          1          1      10015      10016     999001
+        16      10016          1          1      10016      10017     999001
+        17      10017          1          1      10017      10018     999001
+        18      10018          1          1      10018      10019     999001
+        19      10019          1          1      10019      10020     999001
+        20      10020          1          1      10020      10021     999001
+        21      10021          1          1      10021      10022     999001
+        22      10022          1          1      10022      10023     999001
+        23      10023          1          1      10023      10024     999001
+        24      10024          1          1      10024      10025     999001
+        25      20001          1          2      20001      20002     999001
+        26      20002          1          2      20002      20003     999001
+        27      20003          1          2      20003      20004     999001
+        28      20004          1          2      20004      20005     999001
+        29      20005          1          2      20005      20006     999001
+        30      20006          1          2      20006      20007     999001
+        31      20007          1          2      20007      20008     999001
+        32      20008          1          2      20008      20009     999001
+        33      20009          1          2      20009      20010     999001
+        34      20010          1          2      20010      20011     999001
+        35      20011          1          2      20011      20012     999001
+        36      20012          1          2      20012      20013     999001
+        37      20013          1          2      20013      20014     999001
+        38      20014          1          2      20014      20015     999001
+        39      20015          1          2      20015      20016     999001
+        40      20016          1          2      20016      20017     999001
+        41      20017          1          2      20017      20018     999001
+        42      20018          1          2      20018      20019     999001
+        43      20019          1          2      20019      20020     999001
+        44      20020          1          2      20020      20021     999001
+        45      20021          1          2      20021      20022     999001
+        46      20022          1          2      20022      20023     999001
+        47      20023          1          2      20023      20024     999001
+        48      20024          1          2      20024      20025     999001
+        49      30001          1          2      30001      30002     999001
+        50      30002          1          2      30002      30003     999001
+
+ BEAM ELEMENTS
+ -------------
+      LOC-EL     GLO-EL      MATER       GEOM      NODE1      NODE2      NODE3/VECTOR
+        51      30003          1          2      30003      30004     999001
+        52      30004          1          2      30004      30005     999001
+        53      30005          1          2      30005      30006     999001
+        54      30006          1          2      30006      30007     999001
+        55      30007          1          2      30007      30008     999001
+        56      30008          1          2      30008      30009     999001
+        57      30009          1          2      30009      30010     999001
+        58      30010          1          2      30010      30011     999001
+        59      30011          1          2      30011      30012     999001
+        60      30012          1          2      30012      30013     999001
+        61      30013          1          2      30013      30014     999001
+        62      30014          1          2      30014      30015     999001
+        63      30015          1          2      30015      30016     999001
+        64      30016          1          2      30016      30017     999001
+        65      30017          1          2      30017      30018     999001
+        66      30018          1          2      30018      30019     999001
+        67      30019          1          2      30019      30020     999001
+        68      30020          1          2      30020      30021     999001
+        69      30021          1          2      30021      30022     999001
+        70      30022          1          2      30022      30023     999001
+        71      30023          1          2      30023      30024     999001
+        72      30024          1          2      30024      30025     999001
+        73      40001          1          2      40001      40002     999001
+        74      40002          1          2      40002      40003     999001
+        75      40003          1          2      40003      40004     999001
+        76      40004          1          2      40004      40005     999001
+        77      40005          1          2      40005      40006     999001
+        78      40006          1          2      40006      40007     999001
+        79      40007          1          2      40007      40008     999001
+        80      40008          1          2      40008      40009     999001
+        81      40009          1          2      40009      40010     999001
+        82      40010          1          2      40010      40011     999001
+        83      40011          1          2      40011      40012     999001
+        84      40012          1          2      40012      40013     999001
+        85      40013          1          2      40013      40014     999001
+        86      40014          1          2      40014      40015     999001
+        87      40015          1          2      40015      40016     999001
+        88      40016          1          2      40016      40017     999001
+        89      40017          1          2      40017      40018     999001
+        90      40018          1          2      40018      40019     999001
+        91      40019          1          2      40019      40020     999001
+        92      40020          1          2      40020      40021     999001
+        93      40021          1          2      40021      40022     999001
+        94      40022          1          2      40022      40023     999001
+        95      40023          1          2      40023      40024     999001
+        96      40024          1          2      40024      40025     999001
+        97      50001          1          2      50001      50002     999001
+        98      50002          1          2      50002      50003     999001
+        99      50003          1          2      50003      50004     999001
+       100      50004          1          2      50004      50005     999001
+
+ BEAM ELEMENTS
+ -------------
+      LOC-EL     GLO-EL      MATER       GEOM      NODE1      NODE2      NODE3/VECTOR
+       101      50005          1          2      50005      50006     999001
+       102      50006          1          2      50006      50007     999001
+       103      50007          1          2      50007      50008     999001
+       104      50008          1          2      50008      50009     999001
+       105      50009          1          2      50009      50010     999001
+       106      50010          1          2      50010      50011     999001
+       107      50011          1          2      50011      50012     999001
+       108      50012          1          2      50012      50013     999001
+       109      50013          1          2      50013      50014     999001
+       110      50014          1          2      50014      50015     999001
+       111      50015          1          2      50015      50016     999001
+       112      50016          1          2      50016      50017     999001
+       113      50017          1          2      50017      50018     999001
+       114      50018          1          2      50018      50019     999001
+       115      50019          1          2      50019      50020     999001
+       116      50020          1          2      50020      50021     999001
+       117      50021          1          2      50021      50022     999001
+       118      50022          1          2      50022      50023     999001
+       119      50023          1          2      50023      50024     999001
+       120      50024          1          2      50024      50025     999001
+       121      60001          1          2      60001      60002     999001
+       122      60002          1          2      60002      60003     999001
+       123      60003          1          2      60003      60004     999001
+       124      60004          1          2      60004      60005     999001
+       125      60005          1          2      60005      60006     999001
+       126      60006          1          2      60006      60007     999001
+       127      60007          1          2      60007      60008     999001
+       128      60008          1          2      60008      60009     999001
+       129      60009          1          2      60009      60010     999001
+       130      60010          1          2      60010      60011     999001
+       131      60011          1          2      60011      60012     999001
+       132      60012          1          2      60012      60013     999001
+       133      60013          1          2      60013      60014     999001
+       134      60014          1          2      60014      60015     999001
+       135      60015          1          2      60015      60016     999001
+       136      60016          1          2      60016      60017     999001
+       137      60017          1          2      60017      60018     999001
+       138      60018          1          2      60018      60019     999001
+       139      60019          1          2      60019      60020     999001
+       140      60020          1          2      60020      60021     999001
+       141      60021          1          2      60021      60022     999001
+       142      60022          1          2      60022      60023     999001
+       143      60023          1          2      60023      60024     999001
+       144      60024          1          2      60024      60025     999001
+       145      70001          1          2      70001      70002     999001
+       146      70002          1          2      70002      70003     999001
+       147      70003          1          2      70003      70004     999001
+       148      70004          1          2      70004      70005     999001
+       149      70005          1          2      70005      70006     999001
+       150      70006          1          2      70006      70007     999001
+
+ BEAM ELEMENTS
+ -------------
+      LOC-EL     GLO-EL      MATER       GEOM      NODE1      NODE2      NODE3/VECTOR
+       151      70007          1          2      70007      70008     999001
+       152      70008          1          2      70008      70009     999001
+       153      70009          1          2      70009      70010     999001
+       154      70010          1          2      70010      70011     999001
+       155      70011          1          2      70011      70012     999001
+       156      70012          1          2      70012      70013     999001
+       157      70013          1          2      70013      70014     999001
+       158      70014          1          2      70014      70015     999001
+       159      70015          1          2      70015      70016     999001
+       160      70016          1          2      70016      70017     999001
+       161      70017          1          2      70017      70018     999001
+       162      70018          1          2      70018      70019     999001
+       163      70019          1          2      70019      70020     999001
+       164      70020          1          2      70020      70021     999001
+       165      70021          1          2      70021      70022     999001
+       166      70022          1          2      70022      70023     999001
+       167      70023          1          2      70023      70024     999001
+       168      70024          1          2      70024      70025     999001
+
+
+       HIERARCHICAL SUBSET ORGANIZATION
+       --------------------------------
+
+
+  
+  
+ SUBSET:         0,GLOBAL MODEL                                                                                                     
+ ~~~~~~
+  |
+  |________Part(s):         1,core                                    
+                            2,outer_1                                 
+                            3,outer_2                                 
+                            4,outer_3                                 
+                            5,outer_4                                 
+                            6,outer_5                                 
+                            7,outer_6                                 
+
+     BOUNDARY CONDITIONS                                                                 
+     -------------------                                                                 
+       NODE  TRANS. ROTAT.         SKEW
+
+
+
+     IMPOSED DISPLACEMENTS    
+     -------------------    
+         NODE         SKEW        FRAME  DIRECTION   LOAD_CURVE       SENSOR            FSCALE                ASCALE            START_TIME                 STOP_TIME
+       900002            0            0          Z            1            0   0.5750000000000        1.000000000000        0.000000000000       1.0000000000000E+30
+
+
+       RAYLEIGH DAMPING       
+      ---------------------- 
+        NODE GROUP ID . . . . . . . . .         5
+          ALPHA. . . . . . . . . . . . . .  2000.000000000    
+          BETA . . . . . . . . . . . . . .  0.000000000000    
+          MAX TIME STEP FACTOR . . . . . .  1.000000000000    
+          START TIME . . . . . . . . . . .  0.000000000000    
+          STOP TIME  . . . . . . . . . . . 1.0000000000000E+30
+  
+ SPMD IS CHECKING FOR ELEMENT DELETION IN : 
+ STRAND7_0001.rad                                                                                             
+ 
+ DOMAIN DECOMPOSITION USING MULTILEVEL KWAY
+ ------------------------------------------
+ DOMAIN DECOMPOSITION OPTIMIZED FOR PARALLEL ARITHMETIC ON
+ DOMAIN DECOMPOSITION : OPTIMIZED FOR BROADWELL PROCESSOR
+
+    INTERFACES               
+  --------------             
+
+
+
+   INTERFACE NUMBER :         1 all_wires_self_contact
+
+
+    TYPE==11   EDGE to EDGE AUTO IMPACTING    
+
+    BOUND. COND. DELETED AFTER IMPACT IN X DIR  0
+       SECONDARY NODE  (1:YES 0:NO)          Y DIR  0
+                                         Z DIR  0
+    BOUND. COND. DELETED AFTER IMPACT IN X DIR  0
+       MAIN NODE (1:YES 0:NO)          Y DIR  0
+                                         Z DIR  0
+    STIFFNESS FORMULATION .  . . . . . . . . 5
+ 2,3,4,5 : STIFFNESS IS COMPUTED FROM STIFFNESS ON MAIN SIDE
+                                 AND STIFFNESS AT SECONDARY NODES
+    MINIMUM STIFFNESS. . . .  . . . . . . . .   0.000000000000    
+    MAXIMUM STIFFNESS. . . .  . . . . . . . .  1.0000000000000E+30
+    STIFFNESS FACTOR. . . . . . . . . . . . .   1.000000000000    
+    FRICTION FACTOR . . . . . . . . . . . . .   0.000000000000    
+    VARIABLE GAP FLAG . . . . . . . . . . . .     1
+    MINIMUM GAP . . . . . . . . . . . . . . .   0.000000000000    
+    START TIME. . . . . . . . . . . . . . . .   0.000000000000    
+    STOP TIME . . . . . . . . . . . . . . . .  1.0000000000000E+30
+    BUCKET FACTOR . . . . . . . . . . . . . .  0.2000000029802    
+    DE-ACTIVATION OF INITIAL PENETRATIONS . .       1000
+    CRITICAL DAMPING FACTOR . . . . . . . . .  5.0000000000000E-02
+    FRICTION CRITICAL DAMPING FACTOR. . . . .   0.000000000000    
+    QUADRATIC DAMPING FLAG. . . . . . . . . .     0
+    FORMULATION LEVEL . . . . . . . . . . . .     0
+    MEAN POSSIBLE NUMBER OF IMPACT/LINE . . .     4
+    FLAGREMNODE : NOT CONSIDER NEIGHBORING  . .     1
+
+    FRICTION FORMULATION: TOTAL (VISCOUS) FORMULATION
+    DELETION FLAG ON FAILURE OF MAIN ELEMENT (1:YES-ALL/2:YES-ANY) SET TO  1000
+
+      SECONDARY SURFACE INPUT BY SEGMENTS
+      MAIN SURFACE INPUT BY SEGMENTS
+
+
+ INTERFACE NUMBER. . . . . . . . . . . . . .         1
+ INTERFACE TYPE. . . . . . . . . . . . . . .    11
+
+  COMPUTED GAP =   2.395833300000    
+
+WARNING ID :     94
+** WARNING IN INTERFACE GAP
+DESCRIPTION :  
+   -- INTERFACE ID: 1
+   -- INTERFACE TITLE: all_wires_self_contact
+   INPUT GAPmin 3.940000000000 > (MINIMUM MAIN ELEMENT EDGE LENGTH) / 2
+   FOR SELF CONTACT, ARTIFICIAL STIFFENING CAN OCCUR IF AN ELEMENT IS COMPRESSED
+   TO PREVENT THIS WARNING, DEFINE GAPmin < 2.395833300000
+  COMPUTED GAP =   2.395833300000    
+
+WARNING ID :     94
+** WARNING IN INTERFACE GAP
+DESCRIPTION :  
+   -- INTERFACE ID: 1
+   -- INTERFACE TITLE: all_wires_self_contact
+   INPUT GAPmin 3.940000000000 > (MINIMUM MAIN ELEMENT EDGE LENGTH) / 2
+   FOR SELF CONTACT, ARTIFICIAL STIFFENING CAN OCCUR IF AN ELEMENT IS COMPRESSED
+   TO PREVENT THIS WARNING, DEFINE GAPmin < 2.395833300000
+  POSSIBLE IMPACT NUMBER:        1724  (<=          10 *NSN)
+
+      RIGID BODY DEFINITIONS 
+      ---------------------- 
+
+
+     RIGID BODY ID          1 end1
+          PRIMARY NODE                                900001
+          NUMBER OF NODES                                  7
+          SURFACE LINKED TO BODY                           0
+          SKEW NUMBER                                      0
+          SPHERICAL INERTIA FLAG                           2
+          REMOVE SECONDARY NODES FROM RIGID WALL(IF=0)         0
+          CENTER OF MASS FLAG                              3
+          ADDED MASS                                         0.000    
+          ADDED INERTIA                                      0.000               0.000               0.000               0.000               0.000               0.000    
+
+          SECONDARY NODES 
+               10001     20001     30001     40001     50001     60001     70001
+
+     RIGID BODY ID          2 end2
+          PRIMARY NODE                                900002
+          NUMBER OF NODES                                  7
+          SURFACE LINKED TO BODY                           0
+          SKEW NUMBER                                      0
+          SPHERICAL INERTIA FLAG                           2
+          REMOVE SECONDARY NODES FROM RIGID WALL(IF=0)         0
+          CENTER OF MASS FLAG                              3
+          ADDED MASS                                         0.000    
+          ADDED INERTIA                                      0.000               0.000               0.000               0.000               0.000               0.000    
+
+          SECONDARY NODES 
+               10025     20025     30025     40025     50025     60025     70025
+ 
+ --------------------------------------
+ NEW DOMAIN DECOMPOSITION FOR OPTIMIZATION
+ --------------------------------------
+ 
+ DOMAIN DECOMPOSITION USING MULTILEVEL KWAY
+ ------------------------------------------
+ DOMAIN DECOMPOSITION OPTIMIZED FOR PARALLEL ARITHMETIC ON
+ DOMAIN DECOMPOSITION : OPTIMIZED FOR BROADWELL PROCESSOR
+
+    INTERFACES               
+  --------------             
+
+
+
+   INTERFACE NUMBER :         1 all_wires_self_contact
+
+
+    TYPE==11   EDGE to EDGE AUTO IMPACTING    
+
+    BOUND. COND. DELETED AFTER IMPACT IN X DIR  0
+       SECONDARY NODE  (1:YES 0:NO)          Y DIR  0
+                                         Z DIR  0
+    BOUND. COND. DELETED AFTER IMPACT IN X DIR  0
+       MAIN NODE (1:YES 0:NO)          Y DIR  0
+                                         Z DIR  0
+    STIFFNESS FORMULATION .  . . . . . . . . 5
+ 2,3,4,5 : STIFFNESS IS COMPUTED FROM STIFFNESS ON MAIN SIDE
+                                 AND STIFFNESS AT SECONDARY NODES
+    MINIMUM STIFFNESS. . . .  . . . . . . . .   0.000000000000    
+    MAXIMUM STIFFNESS. . . .  . . . . . . . .  1.0000000000000E+30
+    STIFFNESS FACTOR. . . . . . . . . . . . .   1.000000000000    
+    FRICTION FACTOR . . . . . . . . . . . . .   0.000000000000    
+    VARIABLE GAP FLAG . . . . . . . . . . . .     1
+    MINIMUM GAP . . . . . . . . . . . . . . .   0.000000000000    
+    START TIME. . . . . . . . . . . . . . . .   0.000000000000    
+    STOP TIME . . . . . . . . . . . . . . . .  1.0000000000000E+30
+    BUCKET FACTOR . . . . . . . . . . . . . .  0.2000000029802    
+    DE-ACTIVATION OF INITIAL PENETRATIONS . .       1000
+    CRITICAL DAMPING FACTOR . . . . . . . . .  5.0000000000000E-02
+    FRICTION CRITICAL DAMPING FACTOR. . . . .   0.000000000000    
+    QUADRATIC DAMPING FLAG. . . . . . . . . .     0
+    FORMULATION LEVEL . . . . . . . . . . . .     0
+    MEAN POSSIBLE NUMBER OF IMPACT/LINE . . .     4
+    FLAGREMNODE : NOT CONSIDER NEIGHBORING  . .     1
+
+    FRICTION FORMULATION: TOTAL (VISCOUS) FORMULATION
+    DELETION FLAG ON FAILURE OF MAIN ELEMENT (1:YES-ALL/2:YES-ANY) SET TO  1000
+
+      SECONDARY SURFACE INPUT BY SEGMENTS
+      MAIN SURFACE INPUT BY SEGMENTS
+
+
+ INTERFACE NUMBER. . . . . . . . . . . . . .         1
+ INTERFACE TYPE. . . . . . . . . . . . . . .    11
+
+  COMPUTED GAP =   2.395833300000    
+
+WARNING ID :     94
+** WARNING IN INTERFACE GAP
+DESCRIPTION :  
+   -- INTERFACE ID: 1
+   -- INTERFACE TITLE: all_wires_self_contact
+   INPUT GAPmin 3.940000000000 > (MINIMUM MAIN ELEMENT EDGE LENGTH) / 2
+   FOR SELF CONTACT, ARTIFICIAL STIFFENING CAN OCCUR IF AN ELEMENT IS COMPRESSED
+   TO PREVENT THIS WARNING, DEFINE GAPmin < 2.395833300000
+  COMPUTED GAP =   2.395833300000    
+
+WARNING ID :     94
+** WARNING IN INTERFACE GAP
+DESCRIPTION :  
+   -- INTERFACE ID: 1
+   -- INTERFACE TITLE: all_wires_self_contact
+   INPUT GAPmin 3.940000000000 > (MINIMUM MAIN ELEMENT EDGE LENGTH) / 2
+   FOR SELF CONTACT, ARTIFICIAL STIFFENING CAN OCCUR IF AN ELEMENT IS COMPRESSED
+   TO PREVENT THIS WARNING, DEFINE GAPmin < 2.395833300000
+  POSSIBLE IMPACT NUMBER:        1724  (<=          10 *NSN)
+
+WARNING ID :    499
+** WARNING: INITIAL PENETRATIONS IN INTERFACE
+DESCRIPTION :  
+   -- INTERFACE ID: 1
+   -- INTERFACE TITLE: all_wires_self_contact
+   THERE ARE 96 INITIAL PENETRATIONS
+
+      RIGID BODY DEFINITIONS 
+      ---------------------- 
+
+
+     RIGID BODY ID          1 end1
+          PRIMARY NODE                                900001
+          NUMBER OF NODES                                  7
+          SURFACE LINKED TO BODY                           0
+          SKEW NUMBER                                      0
+          SPHERICAL INERTIA FLAG                           2
+          REMOVE SECONDARY NODES FROM RIGID WALL(IF=0)         0
+          CENTER OF MASS FLAG                              3
+          ADDED MASS                                         0.000    
+          ADDED INERTIA                                      0.000               0.000               0.000               0.000               0.000               0.000    
+
+          SECONDARY NODES 
+               10001     20001     30001     40001     50001     60001     70001
+
+     RIGID BODY ID          2 end2
+          PRIMARY NODE                                900002
+          NUMBER OF NODES                                  7
+          SURFACE LINKED TO BODY                           0
+          SKEW NUMBER                                      0
+          SPHERICAL INERTIA FLAG                           2
+          REMOVE SECONDARY NODES FROM RIGID WALL(IF=0)         0
+          CENTER OF MASS FLAG                              3
+          ADDED MASS                                         0.000    
+          ADDED INERTIA                                      0.000               0.000               0.000               0.000               0.000               0.000    
+
+          SECONDARY NODES 
+               10025     20025     30025     40025     50025     60025     70025
+
+
+
+
+
+      RIGID BODY INITIALIZATION 
+      ------------------------- 
+
+     RIGID BODY ID         1
+          PRIMARY NODE             900001
+          NEW X,Y,Z              0.000000      0.000000      0.000000    
+          NEW MASS              0.1489447E-05
+          NEW INERTIA xx yy zz  0.1585498E-04 0.1585498E-04 0.2528221E-04
+          NEW INERTIA xy yz zx -0.9804449E-16  0.000000      0.000000    
+          PRINCIPAL INERTIA 2.5282210650003E-05 1.5854981422701E-05 1.5854981419444E-05
+          SECONDARY NODES 
+               10001     20001     30001     40001     50001     60001     70001
+
+
+      RIGID BODY INITIALIZATION 
+      ------------------------- 
+
+     RIGID BODY ID         2
+          PRIMARY NODE             900002
+          NEW X,Y,Z              0.000000      0.000000      115.0000    
+          NEW MASS              0.1489447E-05
+          NEW INERTIA xx yy zz  0.1585498E-04 0.1585498E-04 0.2528221E-04
+          NEW INERTIA xy yz zx  0.9804639E-16  0.000000      0.000000    
+          PRINCIPAL INERTIA 2.5282210884833E-05 1.5854981595367E-05 1.5854981592110E-05
+          SECONDARY NODES 
+               10025     20025     30025     40025     50025     60025     70025
+
+
+PART MASS & INERTIA
+-------------------
+
+
+PART :          1, core
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.10065148E-05  1.22192840E-02  1.22192840E-02  4.70690854E-05  0.00000000E+00  0.00000000E+00  0.00000000E+00
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+  0.00000000E+00  0.00000000E+00  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          2, outer_1
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04 -3.79227895E-15  7.09634544E-04  2.90099185E-14
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+ -5.42787837E-11  2.74791376E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          3, outer_2
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04  4.58322455E-15  3.54817272E-04 -6.14561543E-04
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+ -5.09372530E-11 -3.32671348E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          4, outer_3
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04 -7.90942849E-16 -3.54817272E-04 -6.14561543E-04
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+  3.34184573E-12 -6.07465822E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          5, outer_4
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04 -3.79227863E-15 -7.09634544E-04 -2.90098211E-14
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+  5.42789517E-11 -2.74791271E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          6, outer_5
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04  4.58322455E-15 -3.54817272E-04  6.14561543E-04
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+  5.09370850E-11  3.32671348E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+PART :          7, outer_6
+            Mass             Ixx             Iyy             Izz             Ixy             Iyz             Izx
+  1.00811586E-05  1.12678492E-02  1.12678492E-02  1.94412838E-04 -7.90942002E-16  3.54817272E-04  6.14561543E-04
+               X               Y               Z     Kin. Energy              Vx              Vy              Vz
+ -3.34185623E-12  6.07465822E-11  5.75000000E+01  0.00000000E+00  0.00000000E+00  0.00000000E+00  0.00000000E+00
+
+
+PART ELEMENT/MATERIAL PARAMETER REVIEW:
+-----------------------
+
+Part id,name:         1 core                   Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         2 outer_1                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         3 outer_2                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         4 outer_3                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         5 outer_4                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         6 outer_5                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+Part id,name:         7 outer_6                Mat type:   1 Elm type: BEAM                   
+----
+  Ismstr        dm        df
+       0    0.0000    0.0100
+
+
+
+     TOTAL MASS AND MASS CENTER
+     --------------------------
+                     MASS                    X                    Y                    Z
+
+      7.1493466203878E-05  3.1100205439779E-17  2.8138281112181E-17   57.50000000000    
+
+
+     TOTAL INERTIA
+     -------------
+                      IXX                  IYY                  IZZ                  IXY                  IYZ                  IZX
+      7.9826379145118E-02  7.9826379145118E-02  1.2135461111723E-03 -9.1056041829837E-21  6.9843160457037E-19  6.0086399695852E-20
+
+
+
+      ADDED NODAL NON-STRUCTURAL MASSES 
+     -----------------------------------
+
+      TOTAL ADDED MASS =   0.000000000000    
+
+
+
+
+     TOTAL ADDED NON-STRUCTURAL INERTIA
+     ------------------
+
+      TOTAL ADDED INERTIA =   0.000000000000    
+
+
+ 
+
+         BEAM  ELEMENTS TIME STEP
+         ------------------------
+
+      TIME STEP       ELEMENT NUMBER
+  9.6538567364614E-07          10023
+  9.6538568573445E-07          10005
+  9.6538568573445E-07          10008
+  9.6538568573445E-07          10017
+  9.6538568573445E-07          10020
+  9.6538568573445E-07          10014
+  9.6538568573445E-07          10011
+  9.6538568694328E-07          10002
+  9.6538568714475E-07          10003
+  9.6538568714475E-07          10001
+  9.6538568774917E-07          10010
+  9.6538568774917E-07          10009
+  9.6538568774917E-07          10019
+  9.6538568774917E-07          10018
+  9.6538568774917E-07          10021
+  9.6538568774917E-07          10016
+  9.6538568774917E-07          10012
+  9.6538568774917E-07          10007
+  9.6538568774917E-07          10013
+  9.6538568774917E-07          10015
+
+
+         NODAL TIME STEP (estimation)
+         ---------------
+
+      TIME STEP       NODE NUMBER
+  8.4047484850526E-07         900001
+  8.4047485560820E-07         900002
+  9.6445416405631E-07          10024
+  9.6445416405631E-07          10023
+  9.6445416707256E-07          10005
+  9.6445416707256E-07          10006
+  9.6445416707256E-07          10014
+  9.6445416707256E-07          10021
+  9.6445416707256E-07          10020
+  9.6445416707256E-07          10018
+  9.6445416707256E-07          10017
+  9.6445416707256E-07          10015
+  9.6445416707256E-07          10012
+  9.6445416707256E-07          10009
+  9.6445416707256E-07          10011
+  9.6445416707256E-07          10008
+  9.6445416737418E-07          10003
+  9.6445416737418E-07          10002
+  9.6445416777635E-07          10004
+  9.6445416807797E-07          10013
+  9.6445416807797E-07          10010
+  9.6445416807797E-07          10016
+  9.6445416807797E-07          10019
+  9.6445416807797E-07          10007
+  9.6445417109422E-07          10022
+  9.8561609696050E-07          70023
+  9.8561609696050E-07          40023
+  9.8561609696247E-07          60024
+  9.8561609696247E-07          30024
+  9.8561609697922E-07          70024
+  9.8561609697922E-07          40024
+  9.8561609697922E-07          20024
+  9.8561609697922E-07          50024
+  9.8561609698020E-07          30023
+  9.8561609698020E-07          60023
+  9.8561609698020E-07          20023
+  9.8561609698020E-07          50023
+  9.8561609991180E-07          40005
+  9.8561609991180E-07          70005
+  9.8561609991180E-07          40011
+  9.8561609991180E-07          30021
+  9.8561609991180E-07          30009
+  9.8561609991180E-07          40017
+  9.8561609991180E-07          70017
+  9.8561609991180E-07          60021
+  9.8561609991180E-07          60009
+  9.8561609991180E-07          70011
+  9.8561609991180E-07          30015
+  9.8561609991180E-07          60015
+  9.8561609991376E-07          30006
+  9.8561609991376E-07          60006
+  9.8561609991376E-07          60012
+  9.8561609991376E-07          70020
+  9.8561609991376E-07          30018
+  9.8561609991376E-07          30012
+  9.8561609991376E-07          70014
+  9.8561609991376E-07          60018
+  9.8561609991376E-07          40020
+  9.8561609991376E-07          70008
+  9.8561609991376E-07          40008
+  9.8561609991376E-07          40014
+  9.8561609993052E-07          50006
+  9.8561609993052E-07          70006
+  9.8561609993052E-07          40006
+  9.8561609993052E-07          20006
+  9.8561609993052E-07          50020
+  9.8561609993052E-07          70018
+  9.8561609993052E-07          50008
+  9.8561609993052E-07          20008
+  9.8561609993052E-07          40012
+  9.8561609993052E-07          20020
+  9.8561609993052E-07          40018
+  9.8561609993052E-07          60008
+  9.8561609993052E-07          70012
+  9.8561609993052E-07          50012
+  9.8561609993052E-07          60014
+  9.8561609993052E-07          50014
+  9.8561609993052E-07          20018
+  9.8561609993052E-07          20014
+  9.8561609993052E-07          30014
+  9.8561609993052E-07          20012
+  9.8561609993052E-07          60020
+  9.8561609993052E-07          30008
+  9.8561609993052E-07          30020
+  9.8561609993052E-07          50018
+  9.8561609993150E-07          30005
+  9.8561609993150E-07          60005
+  9.8561609993150E-07          50005
+  9.8561609993150E-07          20005
+  9.8561609993150E-07          70009
+  9.8561609993150E-07          50015
+  9.8561609993150E-07          50011
+  9.8561609993150E-07          50017
+  9.8561609993150E-07          30011
+  9.8561609993150E-07          20011
+  9.8561609993150E-07          50009
+  9.8561609993150E-07          20009
+  9.8561609993150E-07          60011
+  9.8561609993150E-07          40009
+  9.8561609993150E-07          20017
+
+
+         NODAL TIME STEP DISTRIBUTION 
+         ----------------------------
+
+
+            % OF NODES
+                   ^
+                   |                                                            
+          67.416 --|                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                        #   
+                   |                                                 #      #   
+                   |                                                 #      #   
+                   |                                                 #      #   
+           0.000 --|#  #   #  #  #   #  #  #  #   #  #  #  #   #  #  #   #  # # 
+                    -------------------------------------------------------------> NODAL TIME STEP
+                    |                                                          |
+                8.405E-07                                                  9.856E-07
+  
+  
+
+
+     INITIAL ADDED MASS ESTIMATION for /DT/NODA/CST
+     ----------------------------------------------
+
+
+            DM/M - at first cycle - scaling factor = 0.9
+                   ^
+                   |                                                            
+           0.100 --|                                                          * 
+                   |                                                            
+                   |                                                       *    
+                   |                                                    *       
+                   |                                                 *          
+                   |                                              *             
+                   |                                                            
+                   |                                           *                
+                   |                                         *                  
+                   |                                      *                     
+                   |                                   *                        
+                   |                                *                           
+                   |                                                            
+                   |                             *                              
+                   |                          *                                 
+                   |                        *                                   
+                   |                     *                                      
+                   |                  *                                         
+                   |                                                            
+                   |               *                                            
+                   |            *                                               
+                   |         *                                                  
+           0.005 --|*     *                                                     
+                    -------------------------------------------------------------> TARGET TIME STEP
+                    |                                                          |
+                8.826E-07                                                  9.272E-07
+  
+  
+              DM/M at first cycle          |  Target time step - scaling factor = 0.9  |  Target time step - scaling factor = 0.67
+    -------------------------------------  |  ---------------------------------------  |  ---------------------------------------
+                 1.000E-02                 |                 8.885E-07                 |                 6.614E-07
+                 2.000E-02                 |                 8.929E-07                 |                 6.647E-07
+                 3.000E-02                 |                 8.972E-07                 |                 6.679E-07
+                 4.000E-02                 |                 9.016E-07                 |                 6.712E-07
+                 5.000E-02                 |                 9.059E-07                 |                 6.744E-07
+
+
+    WARNING : These added mass estimations are valid at first cycle only.
+    Because of element deformation or contacts the added mass can increase during the run
+
+
+ SUMMARY OF POSSIBLE INCOMPATIBLE KINEMATIC CONDITIONS :
+ -----------------------------------------------------
+                                  
+ NO TRUE INCOMPATIBLE KINEMATIC CONDITION
+
+ 
+    STARTER STORAGE 
+    --------------- 
+ 
+    STARTER MEMORY USAGE        204 MB
+
+
+     LOCAL ENGINE STORAGE EVALUATION FOR SPMD PROCESSOR     1
+     --------------------------------------------------------
+        RESTART FILE SIZE        19 MB
+ 
+
+     RESTART FILES STRAND7_0000 WRITTEN
+     -------------
+
+  
+------------------------------------------------------------------------
+  
+                   ** COMPUTE TIME INFORMATION **
+  
+ EXECUTION STARTED      :      2026/10/27  14:14:40
+ EXECUTION COMPLETED    :      2026/10/27  14:14:41
+  
+ ELAPSED TIME...........=          0.35 s
+                               00:00:00
+  
+------------------------------------------------------------------------
+
+
+
+     TERMINATION WITH WARNING           
+     ------------------                                                                  
+
+
+------------------------------------------------------------------------------------------------------------------------
+|            ERROR(S) SUMMARY                               |             WARNING(S) SUMMARY                           |
+------------------------------------------------------------------------------------------------------------------------
+|                                                           |                                                          |
+|                                                           |  --- INTERFACES                             5 WARNING(S) |
+|                                                           |       |                                                  |
+|                                                           |       |                                                  |
+|                                                           |       |---     4 WARNING ID :           94               |
+|                                                           |       | ** WARNING IN INTERFACE GAP                      |
+|                                                           |       |                                                  |
+|                                                           |       |---     1 WARNING ID :          499               |
+|                                                           |       | ** WARNING: INITIAL PENETRATIONS IN INTERFACE    |
+|                                                           |       |                                                  |
+|                                                           |                                                          |
+|                                                           |                                                          |
+------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+              0 ERROR(S)            
+              5 WARNING(S)          
+
+
