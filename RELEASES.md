@@ -60,6 +60,9 @@ Linux builds can be executed on:
 
 ## The Windows builds
 
+The precompiled Windows binaries require the [Microsoft Visual C++ v14 Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe).
+Install the latest supported version if it is not already installed.
+
       ├── COPYRIGHT.md
       ├── exec
       │   ├── starter_win64.exe
