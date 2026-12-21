@@ -1,0 +1,279 @@
+ CROSSBEAM_0001.out
+************************************************************************
+**                                                                    **
+**                                                                    **
+**                         OpenCourant Engine                         **
+**                                                                    **
+**            Non-linear Finite Element Analysis Software             **
+**                                                                    **
+**                                                                    **
+**                                                                    **
+**                  Windows 64 bits, Intel compiler                   **
+**                      Double Precision Version                      **
+**                                                                    **
+**                                                                    **
+**                                                                    **
+************************************************************************
+** OpenCourant Software                                               **
+** COPYRIGHT (C) 2026 Siemens                                         **
+** Licensed under GNU Affero General Public License.                  **
+** See License file.                                                  **
+************************************************************************
+ 
+ NUMBER OF SPMD DOMAINS           1
+ NUMBER OF THREADS PER DOMAIN     1
+ NUMBER OF HMPP PROCESSES         1
+  
+ COMPUTATION HARDWARE DESCRIPTION
+  
+ HOSTNAME     CPU TYPE, FREQUENCY AND MEMORY
+ <hostname>   <cpu>
+  
+ STACKSIZE  . . . . . . . . . . . . . . . . . . . . 1430 MB
+ THREAD STACKSIZE . . . . . . . . . . . . . . . . . 400 MB
+ 
+************************************************************************
+
+
+ CROSSBEAMD01                                                                    
+
+
+ FINAL TIME . . . . . . . . . . . . . . . . . . .  0.8902161E-02
+
+ TIME INTERVAL FOR TIME HISTORY PLOTS . . . . . .  0.4451081E-04
+
+ TIME STEP SCALE FACTOR . . . . . . . . . . . . .  0.9000000    
+
+ MINIMUM TIME STEP  . . . . . . . . . . . . . . .   0.000000    
+
+
+ BRICK TIME STEP SCALE FACTOR . . . . . . . . . .  0.9000000    
+ BRICK MINIMUM TIME STEP. . . . . . . . . . . . .   0.000000    
+ MIN. TIME STEP FLAG (1:STOP RUN, 2:DELETE BRICK)     1
+
+ QUAD TIME STEP SCALE FACTOR. . . . . . . . . . .  0.9000000    
+ QUAD MINIMUM TIME STEP . . . . . . . . . . . . .   0.000000    
+ MIN. TIME STEP FLAG (1:STOP RUN, 2:DELETE QUAD).     1
+
+ SHELL TIME STEP SCALE FACTOR . . . . . . . . . .  0.9000000    
+ SHELL MINIMUM TIME STEP. . . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG (1:STOP, 2:DELETE, 3:SMALL STRAIN)    2
+
+ TRUSS TIME STEP SCALE FACTOR . . . . . . . . . .  0.9000000    
+ TRUSS MINIMUM TIME STEP. . . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG (1:STOP, 2:DELETE). . . . . . . .     0
+
+ BEAM TIME STEP SCALE FACTOR. . . . . . . . . . .  0.9000000    
+ BEAM MINIMUM TIME STEP . . . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG (1:STOP, 2:DELETE). . . . . . . .     0
+
+ SPRING TIME STEP SCALE FACTOR. . . . . . . . . .  0.9000000    
+ SPRING MINIMUM TIME STEP . . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG (1:STOP, 2:DELETE). . . . . . . .     0
+
+ AIRBAG TIME STEP SCALE FACTOR. . . . . . . . . .  0.9000000    
+ AIRBAG MINIMUM TIME STEP . . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG (1:STOP). . . . . . . . . . . . .     0
+
+ CONTACT TIME STEP SCALE FACTOR . . . . . . . . .  0.9000000    
+ CONTACT MINIMUM TIME STEP. . . . . . . . . . . .   0.000000    
+ MIN. TIME FLAG(1:STOP, 2:REMOVE NODE FROM INTERF)    0
+
+ PRINTOUT CYCLE FREQUENCY . . . . . . . . . . . . -1000
+
+ RESTART CYCLE FREQUENCY. . . . . . . . . . . . .   10000000
+
+ MAXIMUM RESTART WRITE BEFORE OVERWRITE . . . . .     0
+
+ INVERS: INPUT DECK VERSION . . . . . . . . . . .   101
+ ITTYP : FLAG FOR TYPE OF T-FILE. . . . . . . . .     4
+
+ INITIAL TIME STEP. . . . . . . . . . . . . . . .   0.000000    
+ MAXIMUM TIME STEP. . . . . . . . . . . . . . . .  0.1000000E+21
+
+ PARALLEL ARITHMETIC ON
+ NUMBER OF INTERFACES TO BE ELIMINATED. . . . . .        0
+
+ NUMBER OF PARTS TO BE ELIMINATED . . . . . . . .        0
+
+ NUMBER OF SOLID  ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF QUAD   ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF SHELL  ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF TRUSS  ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF BEAM   ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF SPRING ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF SH_3N  ELEMENT BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF  SPH PARTICLES BLOCKS TO BE ELIMINATED        0
+
+ NUMBER OF RIGID LINKS. . . . . . . . . . . . . .        0
+
+ NUMBER OF NEW BOUNDARY CONDITIONS. . . . . . . .        0
+
+
+ TIME FOR FIRST ANIMATION-FILE PLOT . . . . . . .   0.000000    
+ TIME INTERVAL FOR ANIMATION-FILE PLOTS . . . . .  0.8902161E-02
+ TIME TO STOP ANIMATION-FILE PLOTS. . . . . . . .  0.1000000E+21
+ SENSOR FOR ANIMATION-FILE PLOTS. . . . . . . . .          0
+ TIME INTERVAL FOR SENSOR ANIMATION-FILE PLOTS. .   0.000000    
+
+ VARIABLE SAVED ON ANIMATION FILES (1: YES) :
+      PLASTIC STRAIN. . . . . .     0
+      DENSITY     (SOLID ONLY).     0
+      SPECIFIC ENERGY . . . . .     0
+      HOURGLASS ENERGY. . . . .     0
+      TEMPERATURE (SOLID ONLY).     0
+      THICKNESS   (SHELL ONLY).     0
+      PRESSURE    (SOLID ONLY).     0
+      VON MISES . . . . . . . .     0
+      TURBULENT ENERGY (FLUID).     0
+      TURBULENT VISCOSITY(FLUID)    0
+      VORTICITY (FLUID) . . . .     0
+ NODAL VALUES SAVED ON ANIMATION FILES (1: YES) :
+      PRESSURE. . . . . . . . .     0
+      DENSITY . . . . . . . . .     0
+      TEMPERATURE . . . . . . .     0
+ VECTOR SAVED ON ANIMATION FILES (1: YES) :
+      VELOCITY VECTOR . . . . .     0
+      DISPLACEMENT VECTOR . . .     1
+      ACCELERATION VECTOR . . .     0
+      CONTACT FORCES. . . . . .     1
+      INTERNAL FORCES . . . . .     0
+      EXTERNAL FORCES . . . . .     0
+      SECTION RBY RWALL FORCES.     0
+      ROTATIONAL VELOCITY VECTOR    0
+      CONTACT PRESSURE (VECTORS)    0
+ SHELL TENSOR SAVED ON ANIMATION FILES (1: YES) :
+      MEMBRANE STRESS . . . . .     0
+      BENDING STRESS(MOMENT/T^2)    0
+      UPPER LAYER STRESS. . . .     0
+      LOWER LAYER STRESS. . . .     0
+      MEMBRANE STRAIN . . . . .     0
+      CURVATURE . . . . . . . .     0
+      UPPER LAYER STRAIN. . . .     0
+      LOWER LAYER STRAIN. . . .     0
+ NODAL MASS SAVED ON ANIMATION FILES (1: YES) :    0
+ KEEP DELETED ELEMENT (1: YES) :    0
+
+
+ 27/10/2026
+   CYCLE    TIME      TIME-STEP  ELEMENT          ERROR  I-ENERGY    K-ENERGY T  K-ENERGY R  EXT-WORK     MAS.ERR     TOTAL MASS  MASS ADDED
+       0   0.000      0.4384E-06 BEAM           1   0.0%   0.000       0.000       0.000       0.000       0.000      0.6165E-06   0.000    
+     ANIMATION FILE: CROSSBEAMA001 WRITTEN
+    1000  0.4384E-03  0.4384E-06 BEAM           1  -0.9%  0.9870E-06  0.1182E-05  0.5399E-08  0.2193E-05   0.000      0.6165E-06   0.000    
+    2000  0.8768E-03  0.4384E-06 BEAM           1  -0.8%  0.1191E-04  0.1441E-04  0.1454E-07  0.2654E-04   0.000      0.6165E-06   0.000    
+    3000  0.1315E-02  0.4384E-06 BEAM           1  -1.0%  0.4084E-04  0.5250E-04  0.9684E-08  0.9432E-04   0.000      0.6165E-06   0.000    
+    4000  0.1608E-02  0.2129E-06 NODE          11  -1.7%  0.1890E-03  0.6527E-04  0.9605E-07  0.2588E-03   0.000      0.6165E-06   0.000    
+    5000  0.1821E-02  0.2129E-06 NODE          11  -0.8%  0.5974E-03  0.8184E-04  0.1358E-06  0.6847E-03   0.000      0.6165E-06   0.000    
+    6000  0.2034E-02  0.2129E-06 NODE          11  -0.5%  0.1356E-02  0.1043E-03  0.1494E-06  0.1467E-02   0.000      0.6165E-06   0.000    
+    7000  0.2247E-02  0.2129E-06 NODE          11  -0.3%  0.2537E-02  0.1218E-03  0.1745E-06  0.2668E-02   0.000      0.6165E-06   0.000    
+    8000  0.2460E-02  0.2129E-06 NODE          11  -0.3%  0.4204E-02  0.1355E-03  0.1826E-06  0.4351E-02   0.000      0.6165E-06   0.000    
+    9000  0.2672E-02  0.2129E-06 NODE          11  -0.2%  0.6374E-02  0.1431E-03  0.1948E-06  0.6532E-02   0.000      0.6165E-06   0.000    
+   10000  0.2885E-02  0.2129E-06 NODE          11  -0.2%  0.9031E-02  0.1455E-03  0.1938E-06  0.9195E-02   0.000      0.6165E-06   0.000    
+   11000  0.3098E-02  0.2129E-06 NODE          11  -0.2%  0.1211E-01  0.1388E-03  0.1829E-06  0.1227E-01   0.000      0.6165E-06   0.000    
+   12000  0.3311E-02  0.2129E-06 NODE          11  -0.2%  0.1552E-01  0.1302E-03  0.1743E-06  0.1568E-01   0.000      0.6165E-06   0.000    
+   13000  0.3524E-02  0.2129E-06 NODE          11  -0.2%  0.1911E-01  0.1103E-03  0.1452E-06  0.1925E-01   0.000      0.6165E-06   0.000    
+   14000  0.3737E-02  0.2129E-06 NODE          11  -0.2%  0.2274E-01  0.9561E-04  0.1245E-06  0.2287E-01   0.000      0.6165E-06   0.000    
+   15000  0.3950E-02  0.2129E-06 NODE          11  -0.2%  0.2620E-01  0.6941E-04  0.1005E-06  0.2631E-01   0.000      0.6165E-06   0.000    
+   16000  0.4163E-02  0.2129E-06 NODE          11  -0.1%  0.2939E-01  0.5458E-04  0.7238E-07  0.2949E-01   0.000      0.6165E-06   0.000    
+   17000  0.4376E-02  0.2129E-06 NODE          11  -0.1%  0.3209E-01  0.3109E-04  0.4818E-07  0.3217E-01   0.000      0.6165E-06   0.000    
+   18000  0.4589E-02  0.2129E-06 NODE          11  -0.1%  0.3431E-01  0.2124E-04  0.2709E-07  0.3438E-01   0.000      0.6165E-06   0.000    
+   19000  0.4802E-02  0.2129E-06 NODE          11  -0.1%  0.3587E-01  0.8160E-05  0.1543E-07  0.3593E-01   0.000      0.6165E-06   0.000    
+   20000  0.5014E-02  0.2129E-06 NODE          11  -0.1%  0.3692E-01  0.3525E-05  0.1256E-07  0.3697E-01   0.000      0.6165E-06   0.000    
+   21000  0.5227E-02  0.2129E-06 NODE          11  -0.1%  0.3741E-01  0.6477E-06  0.3092E-08  0.3746E-01   0.000      0.6165E-06   0.000    
+   22000  0.5440E-02  0.2129E-06 NODE          11  -0.1%  0.3759E-01  0.7929E-07  0.2286E-08  0.3764E-01   0.000      0.6165E-06   0.000    
+   23000  0.5653E-02  0.2129E-06 NODE        1011  -0.1%  0.3760E-01  0.5093E-08  0.1578E-09  0.3765E-01   0.000      0.6165E-06   0.000    
+   24000  0.5866E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.4697E-09  0.1584E-10  0.3765E-01   0.000      0.6165E-06   0.000    
+   25000  0.6079E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.5189E-10  0.1184E-11  0.3765E-01   0.000      0.6165E-06   0.000    
+   26000  0.6292E-02  0.2129E-06 NODE        1011  -0.1%  0.3760E-01  0.3912E-11  0.1081E-12  0.3765E-01   0.000      0.6165E-06   0.000    
+   27000  0.6505E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.3484E-12  0.9457E-14  0.3764E-01   0.000      0.6165E-06   0.000    
+   28000  0.6718E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.3854E-13  0.7616E-15  0.3764E-01   0.000      0.6165E-06   0.000    
+   29000  0.6931E-02  0.2129E-06 NODE        1011  -0.1%  0.3760E-01  0.2899E-14  0.7546E-16  0.3764E-01   0.000      0.6165E-06   0.000    
+   30000  0.7144E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.2516E-15  0.5539E-17  0.3764E-01   0.000      0.6165E-06   0.000    
+   31000  0.7356E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.2873E-16  0.5782E-18  0.3764E-01   0.000      0.6165E-06   0.000    
+   32000  0.7569E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.2025E-17  0.4445E-19  0.3764E-01   0.000      0.6165E-06   0.000    
+   33000  0.7782E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.1841E-18  0.3773E-20  0.3764E-01   0.000      0.6165E-06   0.000    
+   34000  0.7995E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.2061E-19  0.3707E-21  0.3764E-01   0.000      0.6165E-06   0.000    
+   35000  0.8208E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.1382E-20  0.2696E-22  0.3764E-01   0.000      0.6165E-06   0.000    
+   36000  0.8421E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.1330E-21  0.2667E-23  0.3764E-01   0.000      0.6165E-06   0.000    
+   37000  0.8634E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.1416E-22  0.2341E-24  0.3763E-01   0.000      0.6165E-06   0.000    
+   38000  0.8847E-02  0.2129E-06 NODE          11  -0.1%  0.3760E-01  0.9508E-24  0.1933E-25  0.3763E-01   0.000      0.6165E-06   0.000    
+
+     RESTART FILES: CROSSBEAM_0001_[0001-0001].rst WRITTEN
+     -------------
+
+     ANIMATION FILE: CROSSBEAMA002 WRITTEN
+  
+                           ** CPU USER TIME **
+  
+  
+                        ** SUMMARY **
+  
+ #PROC  CONTSORT  CONTFOR   ELEMENT   KINCOND   INTEG     IO        T0        ASM       RESOL    
+   1   .3125E-01 .4688E-01 .2344E+00 .1094E+00 .1562E-01 .1719E+00 .4375E+00 .3125E-01 .1422E+01
+  
+ 
+                   ** CUMULATIVE CPU TIME SUMMARY **
+  
+ CONTACT SORTING.............: .3125E-01     2.20 % 
+ CONTACT FORCES..............: .4688E-01     3.30 % 
+ ELEMENT FORCES..............: .2344E+00    16.48 % 
+ KINEMATIC COND..............: .1094E+00     7.69 % 
+ INTEGRATION.................: .1562E-01     1.10 % 
+ ASSEMBLING..................: .3125E-01     2.20 % 
+ OTHERS (including I/O)......: .9531E+00    67.03 % 
+ TOTAL.......................: .1422E+01   100.00 % 
+  
+  
+                           ** ELAPSED TIME **
+  
+  
+                        ** SUMMARY **
+  
+ #PROC  CONTSORT  CONTFOR   ELEMENT   KINCOND   INTEG     IO        T0        ASM       RESOL    
+   1   .1157E+00 .7481E-01 .1787E+00 .7999E-01 .6707E-01 .2049E+00 .2341E+00 .5731E-01 .1433E+01
+  
+                   ** MEMORY USAGE STATISTICS **
+  
+ TOTAL MEMORY USED .........................:       47 MB
+ MAXIMUM MEMORY PER PROCESSOR...............:       47 MB
+ MINIMUM MEMORY PER PROCESSOR...............:       47 MB
+ AVERAGE MEMORY PER PROCESSOR...............:       47 MB
+  
+                   ** DISK USAGE STATISTICS **
+  
+ TOTAL DISK SPACE USED .....................:          0 MB
+ ANIMATION/H3D/TH/OUTP SIZE ................:          0 MB
+ RESTART FILE SIZE .........................:          0 MB
+  
+                   ** COMPUTE TIME INFORMATION **
+                        ** CURRENT ENGINE **
+  
+ EXECUTION STARTED .........................:      2026/10/27  14:12:25
+ EXECUTION COMPLETED .......................:      2026/10/27  14:12:26
+  
+ ELAPSED TIME     =          1.45 s
+                          0:00:01
+
+
+
+     NORMAL TERMINATION      
+
+
+
+     TOTAL NUMBER OF CYCLES  :   38261
+
+  
+                   ** COMPUTE RUNTIME INFORMATION SUMMARY **
+  
+        STARTER RUNTIME =          0.32s (00:00:00)
+ # 001   ENGINE RUNTIME =          1.45s (00:00:01)
+ ------------------------------ 
+ STARTER+ENGINE RUNTIME =          1.77s (00:00:01)
+  
