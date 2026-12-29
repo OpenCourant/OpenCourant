@@ -15,6 +15,13 @@ Copyright>        You should have received a copy of the GNU Affero General Publ
 Copyright>        along with this program.  If not, see <https://www.gnu.org/licenses/>.
 Copyright>
 Copyright>
+Copyright>        OpenCourant
+Copyright>        Copyright (C) 2026 OpenCourant contributors
+Copyright>
+Copyright>        Modified by the OpenCourant project, 2026.
+Copyright>        Modifications are licensed under the GNU Affero General Public
+Copyright>        License, version 3 or (at your option) any later version.
+Copyright>
 Copyright>        This file is part of OpenCourant, a fork of OpenRadioss.
 Copyright>        See COPYRIGHT.md at the root of the repository for the full
 Copyright>        copyright and attribution statement.
@@ -384,6 +391,9 @@ C    -------- sig_rz added here----a verifier EINT(QEPH sans A)-----
         DEV = ERZ*C2*HALF*OFF(EP)
         EINT(EP,1) = EINT(EP,1)+ VSRZ(EP,NG)*DEV
         VSRZ(EP,NG)= VSRZ(EP,NG)+KRZ(EP)*ERZ*OFF(EP)
+C       A deleted shell (OFF=0) keeps no drilling stress,
+C       as its other stresses are zeroed when it breaks.
+        IF (OFF(EP) == ZERO) VSRZ(EP,NG) = ZERO
         EINT(EP,1) = EINT(EP,1)+ VSRZ(EP,NG)*DEV
         DO J=1,4
          VMZ(I,J)=VMZ(I,J)+(BMRZ(I,1,J)*FF(EP,1)+
