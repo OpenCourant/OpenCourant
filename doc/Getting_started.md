@@ -23,6 +23,10 @@ Have a look at the [Getting Started video on Youtube](https://www.youtube.com/wa
         sudo apt-get install python3
         sudo apt-get install python-is-python3
 
+### Install the Microsoft Visual C++ Redistributable (Windows only)
+
+Install the latest supported [Microsoft Visual C++ v14 Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe) if it is not already installed.
+
 ### Download latest OpenCourant stable build
 
 [https://github.com/OpenCourant/OpenCourant/releases](https://github.com/OpenCourant/OpenCourant/releases)

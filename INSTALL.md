@@ -11,6 +11,7 @@ OpenCourant is made of:
 
 **Prerequisites**
 
+* [Windows runtime prerequisite](#windows-runtime-prerequisite)
 * [Environment variables settings under Linux](#environment-variables-settings-under-linux)
 * [Environment variables settings under Windows cmd shell](#environment-variables-settings-under-windows-cmd-shell)
 * [Environment variables settings under Windows cygwin shell](#environment-variables-settings-under-windows-cygwin-shell)
@@ -30,6 +31,13 @@ OpenCourant is made of:
 ## Prerequisites
 
 Download and [build OpenCourant](https://github.com/OpenCourant/OpenCourant/blob/main/HOWTO.md), or download the [binaries](https://github.com/OpenCourant/OpenCourant/releases)
+
+### Windows runtime prerequisite
+
+Before running the precompiled Windows binaries, install the latest supported
+[Microsoft Visual C++ v14 Redistributable (x64)](https://aka.ms/vc14/vc_redist.x64.exe) if it is not already installed.
+This provides runtime libraries such as `VCRUNTIME140.dll`, which are required
+by Starter and Engine.
 
 ### Environment variables settings under Linux
 
