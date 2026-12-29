@@ -1,0 +1,8 @@
+{
+    "enabled": 1,
+    "enabled_sp": 1,
+    "starter": "STRAND7_0000.rad",
+    "engines": [
+        "STRAND7_0001.rad"
+    ]
+}

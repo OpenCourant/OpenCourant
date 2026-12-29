@@ -1,0 +1,13 @@
+    1 Start                    0
+    2 CYCLE	     12000
+    3 TIME	 5.6570e-03
+    4 TSTEP	 4.7120e-07
+    5 ELEMENT	0
+    6 ELTID	     10023
+    7 ERROR	 -0.2
+    8 IENERGY	 1.3190e+04 1.3220e+04
+    9 KENERGYT	 9.3420e-05 1.3220e+04
+   10 KENERGYR	 8.2640e-06 1.3220e+04
+   11 EXTWORK	 1.3220e+04 1.3220e+04
+   12 MASERR	0.000
+   13 Stop                    0

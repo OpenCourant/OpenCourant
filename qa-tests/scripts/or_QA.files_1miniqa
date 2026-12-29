@@ -1104,3 +1104,23 @@ local   ERROR   Diff_Tolerance  0.110526315789474
 local   IENERGY Diff_Tolerance  0.0299039780521263
 local   EXTWORK Diff_Tolerance  0.0314423922603342
 go -engine
+#--------------------------------------------------------------------------------
+#1.92
+test aa
+## path=miniqa/INTERF/INT_11/crossed_beams/data/
+keywords int11 miniqa beam
+input ../miniqa/INTERF/INT_11/crossed_beams/data/CROSSBEAM_0000.rad
+execute -starter
+input ../miniqa/INTERF/INT_11/crossed_beams/data/CROSSBEAM_0001.rad
+extract ../miniqa/INTERF/INT_11/crossed_beams/data/ref.extract
+go -engine
+#--------------------------------------------------------------------------------
+#1.93
+test aa
+## path=miniqa/INTERF/INT_11/strand_1x7_tension/data/
+keywords int11 miniqa beam rbody
+input ../miniqa/INTERF/INT_11/strand_1x7_tension/data/STRAND7_0000.rad
+execute -starter
+input ../miniqa/INTERF/INT_11/strand_1x7_tension/data/STRAND7_0001.rad
+extract ../miniqa/INTERF/INT_11/strand_1x7_tension/data/ref.extract
+go -engine

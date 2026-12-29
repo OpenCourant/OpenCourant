@@ -1,0 +1,16 @@
+# Copyright (C) 2026 PEITRA
+# Model is licensed under CC BY 4.0
+# (https://creativecommons.org/licenses/by/4.0/legalcode).
+#RADIOSS ENGINE
+/RUN/STRAND7/1
+               0.006
+/TFILE/4
+               3e-05
+/ANIM/DT
+                   0               0.006
+/ANIM/VECT/DISP
+/ANIM/VECT/CONT
+/PARITH/ON
+/PRINT/-1000
+/RFILE/0
+/END

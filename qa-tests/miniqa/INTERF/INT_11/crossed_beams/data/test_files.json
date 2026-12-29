@@ -1,0 +1,8 @@
+{
+    "enabled": 1,
+    "enabled_sp": 1,
+    "starter": "CROSSBEAM_0000.rad",
+    "engines": [
+        "CROSSBEAM_0001.rad"
+    ]
+}

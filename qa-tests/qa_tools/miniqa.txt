@@ -156,3 +156,7 @@ add_test(NAME 1.88 COMMAND ${Python_EXECUTABLE} ${Test_script} -deck_dir miniqa/
 
 # add_test(NAME 1.89 COMMAND ${Python_EXECUTABLE} ${Test_script} -deck_dir miniqa/PYTHON/FUNCT_PYTHON -test_id 1.89  ${arguments})
 
+add_test(NAME 1.92 COMMAND ${Python_EXECUTABLE} ${Test_script} -deck_dir miniqa/INTERF/INT_11/crossed_beams -test_id 1.92  ${arguments})
+
+add_test(NAME 1.93 COMMAND ${Python_EXECUTABLE} ${Test_script} -deck_dir miniqa/INTERF/INT_11/strand_1x7_tension -test_id 1.93  ${arguments})
+
